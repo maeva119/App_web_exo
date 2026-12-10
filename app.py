@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route('/')
 def hello():
     # On passe une variable "message" au template HTML
-    return render_template('index.html', message="Hello depuis Python. tomtom et nana sont là !")
+    return render_template('index.html', message="Hello depuis Python. of course tomtom and nana are here !")
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
